@@ -23,6 +23,10 @@ spec:
       kind: ConfigMap
     - group: ""
       kind: Secret
+    - group: ""
+      kind: ResourceQuota
+    - group: ""
+      kind: ServiceAccount
   clusterResourceBlacklist:
     - group: rbac.authorization.k8s.io
       kind: ClusterRole
