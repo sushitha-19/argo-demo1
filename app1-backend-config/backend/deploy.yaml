@@ -3,10 +3,8 @@ kind: Deployment
 metadata:
   name: backend
   namespace: app1-ns
-  annotations:
-    argocd.argoproj.io/sync-wave: "1"
 spec:
-  replicas: 5
+  replicas: 1
   selector:
     matchLabels:
       app: backend
@@ -17,6 +15,6 @@ spec:
     spec:
       containers:
         - name: backend
-          image: sushithaavula/app1-backend:v1.0.0
+          image: cloudwithvarjosh/app1-backend:v1.0.0
           ports:
             - containerPort: 5000
