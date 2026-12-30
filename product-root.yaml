@@ -7,11 +7,11 @@ spec:
   project: default
 
   sources:
-    - repoURL: https://github.com/CloudWithVarJosh/product1-fe-config.git
+    - repoURL: https://github.com/sushitha-19/app1-backend-config.git
       targetRevision: main
       path: argo
 
-    - repoURL: https://github.com/CloudWithVarJosh/product1-be-config.git
+    - repoURL: https://github.com/sushitha-19/app1-frontend-config.git
       targetRevision: main
       path: argo
 
