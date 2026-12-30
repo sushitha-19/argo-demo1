@@ -3,8 +3,10 @@ kind: Deployment
 metadata:
   name: backend
   namespace: app1-ns
+  annotations:
+    argocd.argoproj.io/sync-wave: "1"
 spec:
-  replicas: 3
+  replicas: 5
   selector:
     matchLabels:
       app: backend
